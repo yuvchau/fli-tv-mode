@@ -1,0 +1,11 @@
+{
+  "name": "fli-tv-mode",
+  "appName": "Fli TV Mode",
+  "version": "1.0.0",
+  "description": "Remote control navigation: arrows move a highlight, OK opens, Back goes back.",
+  "packageType": "mods",
+  "websiteURL": "https://fli.cx/",
+  "main": "tvmode.js",
+  "keys": [],
+  "files": ["tvmode.js"]
+}
